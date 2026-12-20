@@ -74,6 +74,13 @@ const endorsements: Endorsement[] = [
     author: "Jennifer Siegel",
     title: "Bruce R. Kuniholm Distinguished Professor of History and Public Policy, Duke University",
   },
+  {
+    id: 10,
+    quote:
+      "Intelligence analysts Mohr and Sandel offer a detailed look at the ways animals have been used in spycraft, particularly as a means of surveillance . . . Absurd and at times unsettling, this will capture the interest of espionage aficionados.",
+    author: "Publishers Weekly",
+    title: "",
+  },
 ];
 
 export default function Endorsements() {
